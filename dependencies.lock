@@ -1,0 +1,50 @@
+dependencies:
+  esp-idf-lib/sh1106:
+    component_hash: 0903b07f8ca8c4311b275958461bbfe3c15c3a2704729a5e9d654869656e3a8d
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.0
+  espressif/mqtt:
+    component_hash: fb18bc3b65aa8c94693a9811ffc322cca8a65d92d5ec84983d3e385080e3969c
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.1.0
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+  nordesems/esp-captive-portal:
+    component_hash: 839807a8c55ccf61827b42c2c7657b1ca71e010529d71d7b8c5c1cd05d0d15f9
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    targets:
+    - esp32
+    - esp32s2
+    - esp32s3
+    - esp32c3
+    - esp32c6
+    - esp32h2
+    version: 1.3.0
+direct_dependencies:
+- esp-idf-lib/sh1106
+- espressif/mqtt
+- idf
+- nordesems/esp-captive-portal
+manifest_hash: 978ab5b8e1da05305429dcfeb92a2af338528fd8032ae841b03c86ff37164b84
+target: esp32
+version: 3.0.0
